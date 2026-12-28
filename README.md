@@ -8,11 +8,12 @@ Community episode script (`.bin`) archive for [GardenSandbox](https://github.com
 
 | Metric | Count |
 |---|---:|
-| Valid scenes in `scenes/` | 1,185 / 1,307 (90.7%) |
-| Missing scenes ([MISSING_SCENES.md](MISSING_SCENES.md)) | 122 |
+| Valid scenes in `scenes/` | 1,189 / 1,307 (91.0%) |
+| Raw JP archive in `scenes-jp/` | 29 (SHA-256: `scenes_jp_sha256.txt`) |
+| Missing scenes ([MISSING_SCENES.md](MISSING_SCENES.md)) | 118 |
 | Event Story (`20*`) missing | 12 |
 | Character Story (`40*`) missing | 28 |
-| Memory Story (`50*`) missing | 82 |
+| Memory Story (`50*`) missing | 78 |
 | Dialogue-less files in `scenes/` | 0 |
 
 ## For Players

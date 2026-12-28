@@ -1,6 +1,6 @@
 # Missing Scenes
 
-Currently have **1185 / 1307** valid scenes (**122** missing).
+Currently have **1189 / 1307** valid scenes (**118** missing).
 
 ## Summary by Prefix
 
@@ -8,7 +8,7 @@ Currently have **1185 / 1307** valid scenes (**122** missing).
 |---|---|---:|
 | `20*` | Event Story | 12 |
 | `40*` | Character Story | 28 |
-| `50*` | Memory Story | 82 |
+| `50*` | Memory Story | 78 |
 
 ## `20*` — Event Story (12)
 
@@ -60,12 +60,11 @@ Currently have **1185 / 1307** valid scenes (**122** missing).
 | `40010001` | Rosie Hughes [Fantasy Sculptor] | A Quiet Night, Clinking Glasses |
 | `40010002` | Rosie Hughes [Fantasy Sculptor] | A Quiet Night, Clinking Glasses |
 
-## `50*` — Memory Story (82)
+## `50*` — Memory Story (78)
 
 | Scene ID | Episode | Title |
 |---|---|---|
 | `50000401` | New Light, Creeping Darkness | How to Stop the Drills |
-| `50000402` | New Light, Creeping Darkness | How to Stop the Drills |
 | `50000601` | Let's Go For It!! | Some Intense Stretching… |
 | `50000602` | Let's Go For It!! | Some Intense Stretching… |
 | `50000801` | Halloween Carnival | The Shinobi Sisters' Adventure |
@@ -87,11 +86,8 @@ Currently have **1185 / 1307** valid scenes (**122** missing).
 | `50002101` | Whiteout Escape | The Tent Incident: Too Close for Comfort! |
 | `50002102` | Whiteout Escape | The Tent Incident: Too Close for Comfort! |
 | `50002201` | The White Lily Flag Blooms by Moonlight | Proof of Grit |
-| `50002202` | The White Lily Flag Blooms by Moonlight | Proof of Grit |
 | `50002301` | The White Lily Flag Blooms by Moonlight | Three Maids' Hospitality? |
 | `50002302` | The White Lily Flag Blooms by Moonlight | Three Maids' Hospitality? |
-| `50002401` | Memory Card Story (unlinked in master data) | Unforgettable |
-| `50002402` | Memory Card Story (unlinked in master data) | Unforgettable |
 | `50002501` | Memory Card Story (unlinked in master data) | Unavoidable Enemies? |
 | `50002502` | Memory Card Story (unlinked in master data) | Unavoidable Enemies? |
 | `50002601` | Carved Anamnesis | Bumbling Chairwoman |
