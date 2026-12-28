@@ -10,6 +10,7 @@ Arsip komunitas file script episode (`.bin`) untuk [GardenSandbox](https://githu
 |---|---:|
 | Scene valid di `scenes/` | 1.189 / 1.307 (91,0%) |
 | Arsip JP mentah di `scenes-jp/` | 29 (SHA-256: `scenes_jp_sha256.txt`) |
+| Terjemahan fan dari JP di `scenes/` ([TRANSLATED_SCENES.md](TRANSLATED_SCENES.md)) | 4 |
 | Scene kurang ([MISSING_SCENES.md](MISSING_SCENES.md)) | 118 |
 | Event Story (`20*`) kurang | 12 |
 | Character Story (`40*`) kurang | 28 |

@@ -10,6 +10,7 @@ Community episode script (`.bin`) archive for [GardenSandbox](https://github.com
 |---|---:|
 | Valid scenes in `scenes/` | 1,189 / 1,307 (91.0%) |
 | Raw JP archive in `scenes-jp/` | 29 (SHA-256: `scenes_jp_sha256.txt`) |
+| Fan-translated from JP in `scenes/` ([TRANSLATED_SCENES.md](TRANSLATED_SCENES.md)) | 4 |
 | Missing scenes ([MISSING_SCENES.md](MISSING_SCENES.md)) | 118 |
 | Event Story (`20*`) missing | 12 |
 | Character Story (`40*`) missing | 28 |
