@@ -1,16 +1,17 @@
 # Missing Scenes
 
-Currently have **1191 / 1307** valid scenes (**116** missing).
+Currently have **1191 / 1331** valid scenes (**140** missing, updated for Dec 29 EN `1.0.82` `master_data.bin`).
 
 ## Summary by Prefix
 
 | Prefix | Category | Missing |
 |---|---|---:|
-| `20*` | Event Story | 12 |
-| `40*` | Character Story | 26 |
-| `50*` | Memory Story | 78 |
+| `20*` | Event Story | 20 |
+| `40*` | Character Story | 30 |
+| `50*` | Memory Story | 82 |
+| `61*` | Character Affection / Date | 8 |
 
-## `20*` — Event Story (12)
+## `20*` — Event Story (20)
 
 | Scene ID | Episode | Title |
 |---|---|---|
@@ -26,8 +27,16 @@ Currently have **1191 / 1307** valid scenes (**116** missing).
 | `20201001` | Event 2020 (stripped on official CDN) | Episode 10 |
 | `20201101` | Event 2020 (stripped on official CDN) | Episode 11 |
 | `20201201` | Event 2020 (stripped on official CDN) | Episode 12 |
+| `20240101` | Event 2024 (no `Mtag 8` row yet in EN `1.0.82`) | Episode 1 |
+| `20240201` | Event 2024 (no `Mtag 8` row yet in EN `1.0.82`) | Episode 2 |
+| `20240301` | Event 2024 (no `Mtag 8` row yet in EN `1.0.82`) | Episode 3 |
+| `20240401` | Event 2024 (no `Mtag 8` row yet in EN `1.0.82`) | Episode 4 |
+| `20240501` | Event 2024 (no `Mtag 8` row yet in EN `1.0.82`) | Episode 5 |
+| `20240601` | Event 2024 (no `Mtag 8` row yet in EN `1.0.82`) | Episode 6 |
+| `20240701` | Event 2024 (no `Mtag 8` row yet in EN `1.0.82`) | Episode 7 |
+| `20240801` | Event 2024 (no `Mtag 8` row yet in EN `1.0.82`) | Episode 8 |
 
-## `40*` — Character Story (26)
+## `40*` — Character Story (30)
 
 | Scene ID | Episode | Title |
 |---|---|---|
@@ -57,8 +66,12 @@ Currently have **1191 / 1307** valid scenes (**116** missing).
 | `40009902` | Rosie Hughes [Fantasy Sculptor] | Payback for the Oblivious Guy |
 | `40010001` | Rosie Hughes [Fantasy Sculptor] | A Quiet Night, Clinking Glasses |
 | `40010002` | Rosie Hughes [Fantasy Sculptor] | A Quiet Night, Clinking Glasses |
+| `40014501` | Dorothea Kirkland [Lady of New Year's Festivities] (no `Mtag 8` row yet) | Episode 1 |
+| `40014502` | Dorothea Kirkland [Lady of New Year's Festivities] (no `Mtag 8` row yet) | Episode 2 |
+| `40014601` | Claudia Wagner [Bridge of Harmony Across the New Year] (no `Mtag 8` row yet) | Episode 1 |
+| `40014602` | Claudia Wagner [Bridge of Harmony Across the New Year] (no `Mtag 8` row yet) | Episode 2 |
 
-## `50*` — Memory Story (78)
+## `50*` — Memory Story (82)
 
 | Scene ID | Episode | Title |
 |---|---|---|
@@ -140,3 +153,20 @@ Currently have **1191 / 1307** valid scenes (**116** missing).
 | `50006202` | First Contact | Don't Burn Me |
 | `50006401` | Operation: Xmas Solo Cheer Squad!☆彡 | Glistening Sweat on a Holy Night |
 | `50006402` | Operation: Xmas Solo Cheer Squad!☆彡 | Glistening Sweat on a Holy Night |
+| `50006501` | Drunk on Growing Desires | By Your Side, Just as I Am |
+| `50006502` | Drunk on Growing Desires | By Your Side, Just as I Am |
+| `50006601` | Drunk on Growing Desires | Leave This Heinous Villain to Me! |
+| `50006602` | Drunk on Growing Desires | Leave This Heinous Villain to Me! |
+
+## `61*` — Character Affection / Date (8)
+
+| Scene ID | Episode | Title |
+|---|---|---|
+| `61084001` | Dorothea Kirkland "Lady of New Year's Festivities" | Promoting Amatsu |
+| `61084002` | Dorothea Kirkland "Lady of New Year's Festivities" | Kimono Fair |
+| `61084003` | Dorothea Kirkland "Lady of New Year's Festivities" | Reminds Me of Someone |
+| `61084004` | Dorothea Kirkland "Lady of New Year's Festivities" | Observing Training |
+| `61085001` | Claudia Wagner "Bridge of Harmony Across the New Year" | Learning About Amatsu Culture |
+| `61085002` | Claudia Wagner "Bridge of Harmony Across the New Year" | Amatsu Kimono Fair |
+| `61085003` | Claudia Wagner "Bridge of Harmony Across the New Year" | Amatsu Kimono Fair |
+| `61085004` | Claudia Wagner "Bridge of Harmony Across the New Year" | Amatsu Kimono Fair |
