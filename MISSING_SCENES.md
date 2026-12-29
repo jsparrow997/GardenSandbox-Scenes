@@ -1,13 +1,13 @@
 # Missing Scenes
 
-Currently have **1189 / 1307** valid scenes (**118** missing).
+Currently have **1191 / 1307** valid scenes (**116** missing).
 
 ## Summary by Prefix
 
 | Prefix | Category | Missing |
 |---|---|---:|
 | `20*` | Event Story | 12 |
-| `40*` | Character Story | 28 |
+| `40*` | Character Story | 26 |
 | `50*` | Memory Story | 78 |
 
 ## `20*` — Event Story (12)
@@ -27,12 +27,10 @@ Currently have **1189 / 1307** valid scenes (**118** missing).
 | `20201101` | Event 2020 (stripped on official CDN) | Episode 11 |
 | `20201201` | Event 2020 (stripped on official CDN) | Episode 12 |
 
-## `40*` — Character Story (28)
+## `40*` — Character Story (26)
 
 | Scene ID | Episode | Title |
 |---|---|---|
-| `40000601` | Chiyuru: Maze Enthusiast | Unchanging |
-| `40000602` | Chiyuru: Maze Enthusiast | Unchanging |
 | `40005801` | Julia Barnes [Hedonistic Wild Card] | Memory Stride |
 | `40005802` | Julia Barnes [Hedonistic Wild Card] | Memory Stride |
 | `40005901` | Julia Barnes [Hedonistic Wild Card] | Continue Together |
